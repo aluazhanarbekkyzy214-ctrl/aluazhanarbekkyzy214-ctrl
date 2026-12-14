@@ -1,5 +1,5 @@
 ## Hi there 👋 
-приветствую на сайте!
+Hello 
 
 <!--
 **aluazhanarbekkyzy214-ctrl/aluazhanarbekkyzy214-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
